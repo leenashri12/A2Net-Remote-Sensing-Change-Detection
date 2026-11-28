@@ -1,0 +1,64 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Final BTP Project Reports and Diagrams (Excluded)
+A2Net_BTP_Report*
+*.pdf
+fig_*.png
+generate_btp_report.py
+iiits_logo*
+
+# Temporary test and debug files
+test_*.png
+verify_page_*.png
+check_page_*.png
+edge_pdf_page_*.png
+slide4_*.jpg
+presentation_raw.txt
+
+# Scratch evaluation output directories
+Predict/
+prediction_output/
+analysis_output/
+evaluation_results/
+visual_results/
+bcdd/
+levir/
+sysu/
+
+# Temporary test scripts
+test_class.py
+test_fpdf.py
+test_p1.py
+test_step.py
+update_toc.py
+update_21_toc.py
+fix_script.py
+build_clean_pdf.py
+build_html_report.py
+enum_results.py
+health_check.py
+print_results.py
+run_ablation_and_report.py
+predict_pair.py
+
+# Datasets (Never push datasets to GitHub)
+data/
+Levir/
+Levir_256_patches/
+BCDD/
+SYSU-CD/
+
+# OS metadata
+.DS_Store
+Thumbs.db

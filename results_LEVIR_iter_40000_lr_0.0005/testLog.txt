@@ -1,0 +1,3 @@
+Parameters: 3780356
+Epoch	Kappa	IoU	F1	R	P
+Test		0.9129		0.8472		0.9173		0.9059		0.9290
